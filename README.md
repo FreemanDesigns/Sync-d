@@ -1,9 +1,9 @@
 # Sync'd — Product Management Case Study
 
-**AI-enabled creative collaboration & editorial workflow platform**  
-*Where ideas move together.*
+**A collaborative platform that transforms shared ideas into meaningful work.**  
+*Collaboration begins with an idea.*
 
-Independent product initiative · Active practical use · Case study reviewed December 3, 2026
+Independent product initiative · Active practical use · Case study reviewed December 10, 2026
 
 [Illustrated portfolio case study](https://darrylearley.vercel.app/syncd.html) · [Professional portfolio](https://darrylearley.vercel.app/) · [Related GroupChat case study](https://github.com/FreemanDesigns/groupchat-product-case-study)
 
@@ -28,6 +28,12 @@ While leading development of a screenplay, I found that creative suggestions wer
 Rather than introducing another general-purpose messaging channel, I conceived Sync'd as a focused workflow product. Contributors needed a low-friction way to submit and revisit ideas. Editorial leads needed a separate space to evaluate those ideas and preserve the rationale and status of decisions.
 
 The screenplay project became the first practical use case. Sync'd is an independent product concept, applicable to other creative and editorial workflows.
+
+### December 10, 2026 · Product discovery milestone
+
+Funny Business showed why collaboration can begin before a document exists. A writer can contribute a premise between sessions, develop it through revisions and keep credit when an editor carries it forward. The editor can trace the selected text to a specific decision. In the first use case I checked four exported entries against their approved revisions. Incorporating those entries into the manuscript remained a human step.
+
+This experience shaped three product pillars: Asynchronous Collaboration, Collective Productivity and Freedom to Contribute. It also raised questions about safe participation, feedback between sessions and how to connect decisions to documents across multiple projects. These are qualitative findings from one setting. The [Product Strategy & Brand Identity](PRODUCT_STRATEGY.md) records the mission, design choices, evidence boundaries and exploratory roadmap.
 
 ## 2. The solution: two complementary experiences
 
@@ -103,7 +109,7 @@ Acceptance requires persistent, synchronized discussions; accurate event routing
 
 I use ChatGPT to accelerate product discovery, requirements development, creative workflow analysis, implementation guidance and release planning. AI helps translate a real problem into structured requirements, but editorial judgment and product decisions remain human responsibilities.
 
-The product separates AI-assisted creative development from the source of truth for submitted ideas and editorial decisions. This case study does not claim an autonomous AI editorial engine or unverified in-app AI features.
+Core collaboration and editorial work run without embedded AI. Integrated AI orchestration belongs to the future vision. The product separates AI-assisted creative development from the source of truth for submitted ideas and editorial decisions. This case study does not claim an autonomous AI editorial engine or unverified in-app AI features.
 
 My responsibilities include:
 
@@ -156,6 +162,6 @@ The next release represents a shift from idea management toward genuine creative
 
 ---
 
-**Darryl Earley II** — Product Management · Product Operations · AI-enabled workflow development
+**Darryl Earley II** — Product Management · Product Operations · AI-assisted product development
 
 [Professional portfolio](https://darrylearley.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/darryl-earley-ii-3516981a6)
